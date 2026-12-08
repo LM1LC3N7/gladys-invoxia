@@ -143,3 +143,5 @@ id itself nor the serial number).
 - Nothing is commanded: neither the mode of the tracker, nor the "lost"
   mode, nor the alerts.
 - Never tested with a real tracker: see TODO.md in the repository.
+
+Invoxia and its logo are trademarks of Invoxia SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Invoxia SAS.

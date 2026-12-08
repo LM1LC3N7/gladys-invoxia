@@ -38,9 +38,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-Invoxia is a trademark of its owner; this integration is unofficial and not
-affiliated with Invoxia.
-
 ## LM1LC3N7/gladys-phonetrack
 
 The structure of the app (start queue, epochs of the loop, refusal kept as
@@ -48,3 +45,5 @@ a salted HMAC in `/data`, bounded pauses, state budget, transport badges,
 never a smaller device, the "silent" trigger), the HTTP transport and the
 test helpers follow this integration of the same author, under the Apache
 License 2.0 of this repository.
+
+Invoxia and its logo are trademarks of Invoxia SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Invoxia SAS.

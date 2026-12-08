@@ -153,3 +153,5 @@ l'identifiant lui-même ni le numéro de série).
 - Rien n'est commandé : ni le mode du traceur, ni le mode « perdu », ni les
   alertes.
 - Jamais testée avec un vrai traceur : voir TODO.md dans le dépôt.
+
+Invoxia et son logo sont des marques d'Invoxia SAS. Cette intégration est non officielle, sans lien avec Invoxia SAS ni approuvée par Invoxia SAS.

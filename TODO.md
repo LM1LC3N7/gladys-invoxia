@@ -204,3 +204,4 @@ failedMark, failCount, retryRound }`, no new read before its status moves
 - `gladys_version >=5.1.0` (scene triggers). Categories `services`,
   `security` (anti-theft). No `location: true`: the houses of Gladys are
   never read.
+- 2026-12-08 — Logo: permitted; header logo of https://www.invoxia.com/ (https://www.invoxia.com/_ipx/q_80/icons/renaissance/logo-black-no-dots.svg, copied as is to assets/logo.svg); https://www.invoxia.com/legal/site/legal-notice and /legal/services/general have no clause on logos or marks; no brand or press page found; holder read in the legal notice: Invoxia SAS.

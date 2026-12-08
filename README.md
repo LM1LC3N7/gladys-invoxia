@@ -93,3 +93,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+Invoxia and its logo are trademarks of Invoxia SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Invoxia SAS.
